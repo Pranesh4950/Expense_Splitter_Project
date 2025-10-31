@@ -80,7 +80,7 @@
                 {{ getUserName(pid).charAt(0).toUpperCase() }}
               </span>
             </td>
-            <td>₹{{ (exp.amount / exp.participantUserIds.length).toFixed(2) }}</td>
+            <td>₹{{ (exp.amount / (exp.participantUserIds.length + 1)).toFixed(2) }}</td>
             <td>{{ formatDate(exp.date || exp.createdAt || new Date()) }}</td>
             <td>
               <button
