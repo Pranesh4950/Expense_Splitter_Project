@@ -50,5 +50,3 @@ Built using **Spring Boot**, **MongoDB**, **JWT Authentication**, and **Vue.js**
 
 ---
 
-## 📦 Project Structure
-
